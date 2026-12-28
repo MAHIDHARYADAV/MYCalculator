@@ -1,0 +1,45 @@
+# Build outputs
+/build
+/app/build
+.build-outputs/
+/captures
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+
+# Local environment & IDE configuration
+local.properties
+/local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Native build caches
+.externalNativeBuild/
+.cxx/
+
+# Environment files & secrets
+.env
+.env.*
+!.env.example
+google-services.json
+
+# Signing keys & credentials (never commit to Git)
+*.jks
+*.keystore
+*.p12
+*.pem
+debug.keystore
+debug.keystore.base64
+keystore.properties
+signing.properties
+
+# Local preview artifacts
+.android-preview/

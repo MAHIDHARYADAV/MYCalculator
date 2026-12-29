@@ -1,4 +1,4 @@
-package com.forma.calculator.calculator
+﻿package com.my.calculator.calculator
 
 import java.math.BigDecimal
 import java.math.MathContext
@@ -34,7 +34,7 @@ object NumberFormatter {
     return if (useScientific) {
       val sciFormatter = DecimalFormat("0.######E0", usSymbols)
       val formatted = sciFormatter.format(rounded)
-      formatted.replace("E", "×10^")
+      formatted.replace("E", "Ã—10^")
     } else {
       val plain = rounded.toPlainString()
       formatPlainNumberString(plain)
@@ -106,3 +106,4 @@ object NumberFormatter {
     return sb.reverse().toString()
   }
 }
+

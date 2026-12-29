@@ -1,12 +1,12 @@
-package com.forma.calculator.ui
+﻿package com.my.calculator.ui
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
-import com.forma.calculator.calculator.CalculatorEngine
-import com.forma.calculator.calculator.CalculatorOperation
-import com.forma.calculator.calculator.CalculatorState
-import com.forma.calculator.calculator.HistoryEntry
-import com.forma.calculator.data.CalculatorStorage
+import com.my.calculator.calculator.CalculatorEngine
+import com.my.calculator.calculator.CalculatorOperation
+import com.my.calculator.calculator.CalculatorState
+import com.my.calculator.calculator.HistoryEntry
+import com.my.calculator.data.CalculatorStorage
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -134,3 +134,4 @@ class CalculatorViewModel(
       }
   }
 }
+

@@ -1,6 +1,6 @@
 <resources>
-    <string name="app_name">Forma Calculator</string>
-    <string name="brand_wordmark">FORMA</string>
+    <string name="app_name">Calculator</string>
+    <string name="brand_wordmark">MYCalculator</string>
     <string name="cd_history">Calculation history</string>
     <string name="cd_theme_toggle_light">Switch to light theme</string>
     <string name="cd_theme_toggle_dark">Switch to dark theme</string>

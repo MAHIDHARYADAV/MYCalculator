@@ -1,4 +1,4 @@
-package com.forma.calculator.ui.components
+﻿package com.my.calculator.ui.components
 
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.Spring
@@ -44,10 +44,10 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.forma.calculator.R
-import com.forma.calculator.calculator.CalculatorOperation
-import com.forma.calculator.ui.theme.FormaTheme
-import com.forma.calculator.ui.theme.SpaceGroteskFontFamily
+import com.my.calculator.R
+import com.my.calculator.calculator.CalculatorOperation
+import com.my.calculator.ui.theme.FormaTheme
+import com.my.calculator.ui.theme.SpaceGroteskFontFamily
 
 private enum class KeyStyle {
   DIGIT,
@@ -76,7 +76,7 @@ fun CalculatorKeypad(
     modifier = modifier.fillMaxWidth(),
     verticalArrangement = Arrangement.spacedBy(spacing),
   ) {
-    // Row 1: AC  ±  %  ÷
+    // Row 1: AC  Â±  %  Ã·
     Row(
       modifier = Modifier
         .fillMaxWidth()
@@ -96,7 +96,7 @@ fun CalculatorKeypad(
           .fillMaxHeight(),
       )
       KeypadButton(
-        label = "±",
+        label = "Â±",
         style = KeyStyle.FUNCTION,
         cornerRadius = cornerRadius,
         contentDescriptionText = stringResource(R.string.cd_toggle_sign),
@@ -131,7 +131,7 @@ fun CalculatorKeypad(
       )
     }
 
-    // Row 2: 7  8  9  ×
+    // Row 2: 7  8  9  Ã—
     Row(
       modifier = Modifier
         .fillMaxWidth()
@@ -165,7 +165,7 @@ fun CalculatorKeypad(
       )
     }
 
-    // Row 3: 4  5  6  −
+    // Row 3: 4  5  6  âˆ’
     Row(
       modifier = Modifier
         .fillMaxWidth()
@@ -233,7 +233,7 @@ fun CalculatorKeypad(
       )
     }
 
-    // Row 5: 0  .  ⌫  =
+    // Row 5: 0  .  âŒ«  =
     Row(
       modifier = Modifier
         .fillMaxWidth()
@@ -423,3 +423,4 @@ private fun KeypadButton(
     }
   }
 }
+

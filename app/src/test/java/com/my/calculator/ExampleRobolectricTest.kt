@@ -1,4 +1,4 @@
-package com.forma.calculator
+﻿package com.my.calculator
 
 import android.content.Context
 import androidx.test.core.app.ApplicationProvider
@@ -9,7 +9,7 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
-@Config(sdk = [36])
+@Config(sdk = [35])
 class ExampleRobolectricTest {
 
   @Test
@@ -19,3 +19,4 @@ class ExampleRobolectricTest {
     assertTrue("Expected non-blank app_name", appName.isNotBlank())
   }
 }
+

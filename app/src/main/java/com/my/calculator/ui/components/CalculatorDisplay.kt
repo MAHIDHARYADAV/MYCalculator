@@ -1,4 +1,4 @@
-package com.forma.calculator.ui.components
+﻿package com.my.calculator.ui.components
 
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.fadeIn
@@ -37,11 +37,11 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.forma.calculator.R
-import com.forma.calculator.calculator.CalculatorError
-import com.forma.calculator.calculator.CalculatorState
-import com.forma.calculator.ui.theme.FormaTheme
-import com.forma.calculator.ui.theme.SpaceGroteskFontFamily
+import com.my.calculator.R
+import com.my.calculator.calculator.CalculatorError
+import com.my.calculator.calculator.CalculatorState
+import com.my.calculator.ui.theme.FormaTheme
+import com.my.calculator.ui.theme.SpaceGroteskFontFamily
 
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
@@ -200,3 +200,4 @@ fun CalculatorDisplay(
     }
   }
 }
+

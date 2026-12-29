@@ -1,8 +1,8 @@
-package com.forma.calculator.ui.theme
+﻿package com.my.calculator.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Dark theme palette — minimal obsidian black & charcoal with restrained warm amber accent
+// Dark theme palette â€” minimal obsidian black & charcoal with restrained warm amber accent
 val ObsidianBackground = Color(0xFF0B0B0D)
 val ObsidianSurface = Color(0xFF131317)
 val ObsidianSurfaceElevated = Color(0xFF1A1A20)
@@ -22,7 +22,7 @@ val AmberAccentDarkPressed = Color(0xFFD67C29)
 val OnAmberDark = Color(0xFF0B0B0D)
 val ErrorDark = Color(0xFFE86F72)
 
-// Light theme palette — warm architectural alabaster with deep graphite & restrained amber accent
+// Light theme palette â€” warm architectural alabaster with deep graphite & restrained amber accent
 val AlabasterBackground = Color(0xFFF6F5F2)
 val AlabasterSurface = Color(0xFFFFFFFF)
 val AlabasterSurfaceElevated = Color(0xFFEEECE7)
@@ -41,3 +41,4 @@ val AmberAccentLight = Color(0xFFC86A1B)
 val AmberAccentLightPressed = Color(0xFFAE5912)
 val OnAmberLight = Color(0xFFFFFFFF)
 val ErrorLight = Color(0xFFB9383C)
+

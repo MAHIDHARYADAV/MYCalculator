@@ -1,4 +1,4 @@
-package com.forma.calculator.ui
+﻿package com.my.calculator.ui
 
 import android.content.ClipData
 import android.content.ClipboardManager
@@ -59,11 +59,11 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
-import com.forma.calculator.R
-import com.forma.calculator.ui.components.CalculatorDisplay
-import com.forma.calculator.ui.components.CalculatorKeypad
-import com.forma.calculator.ui.components.HistoryPanel
-import com.forma.calculator.ui.theme.FormaTheme
+import com.my.calculator.R
+import com.my.calculator.ui.components.CalculatorDisplay
+import com.my.calculator.ui.components.CalculatorKeypad
+import com.my.calculator.ui.components.HistoryPanel
+import com.my.calculator.ui.theme.FormaTheme
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -90,7 +90,7 @@ fun CalculatorScreen(
     }
   }
 
-  val handleReuseEntry: (com.forma.calculator.calculator.HistoryEntry) -> Unit = { entry ->
+  val handleReuseEntry: (com.my.calculator.calculator.HistoryEntry) -> Unit = { entry ->
     viewModel.onReuseHistoryEntry(entry)
     scope.launch {
       snackbarHostState.currentSnackbarData?.dismiss()
@@ -371,3 +371,4 @@ private fun FormaTopBar(
     }
   }
 }
+

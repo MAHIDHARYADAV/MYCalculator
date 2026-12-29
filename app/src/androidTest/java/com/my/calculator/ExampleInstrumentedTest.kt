@@ -1,4 +1,4 @@
-package com.forma.calculator
+﻿package com.my.calculator
 
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
@@ -20,3 +20,4 @@ class ExampleInstrumentedTest {
     assertEquals(BuildConfig.APPLICATION_ID, appContext.packageName)
   }
 }
+

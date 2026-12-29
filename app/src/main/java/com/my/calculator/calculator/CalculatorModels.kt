@@ -1,10 +1,10 @@
-package com.forma.calculator.calculator
+﻿package com.my.calculator.calculator
 
 enum class CalculatorOperation(val symbol: String) {
   ADD("+"),
-  SUBTRACT("−"),
-  MULTIPLY("×"),
-  DIVIDE("÷"),
+  SUBTRACT("âˆ’"),
+  MULTIPLY("Ã—"),
+  DIVIDE("Ã·"),
 }
 
 enum class CalculatorError {
@@ -35,3 +35,4 @@ data class EvaluationOutcome(
   val state: CalculatorState,
   val historyEntry: HistoryEntry? = null,
 )
+

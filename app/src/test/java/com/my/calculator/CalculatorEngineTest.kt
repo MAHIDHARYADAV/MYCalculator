@@ -1,8 +1,8 @@
-package com.forma.calculator
+﻿package com.my.calculator
 
-import com.forma.calculator.calculator.CalculatorEngine
-import com.forma.calculator.calculator.CalculatorError
-import com.forma.calculator.calculator.CalculatorOperation
+import com.my.calculator.calculator.CalculatorEngine
+import com.my.calculator.calculator.CalculatorError
+import com.my.calculator.calculator.CalculatorOperation
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
@@ -56,7 +56,7 @@ class CalculatorEngineTest {
     val outcome = engine.evaluate()
 
     assertEquals("-27", outcome.state.displayText)
-    assertEquals("15 − 42", outcome.state.expressionText)
+    assertEquals("15 âˆ’ 42", outcome.state.expressionText)
   }
 
   @Test
@@ -262,7 +262,7 @@ class CalculatorEngineTest {
     val outcome = engine.evaluate()
 
     assertEquals(CalculatorError.DIVIDE_BY_ZERO, outcome.state.error)
-    assertEquals("10 ÷ 0", outcome.state.expressionText)
+    assertEquals("10 Ã· 0", outcome.state.expressionText)
     assertNull(outcome.historyEntry)
 
     // Entering a digit recovers cleanly
@@ -289,7 +289,7 @@ class CalculatorEngineTest {
     val state = engine.inputOperation(CalculatorOperation.ADD)
 
     assertEquals(CalculatorError.DIVIDE_BY_ZERO, state.error)
-    assertEquals("9 ÷ 0", state.expressionText)
+    assertEquals("9 Ã· 0", state.expressionText)
   }
 
   @Test
@@ -308,7 +308,7 @@ class CalculatorEngineTest {
     engine.inputOperation(CalculatorOperation.MULTIPLY)
     enterNumber("999999999")
     val result = engine.evaluate().state.displayText
-    assertTrue(result.contains("×10^"))
+    assertTrue(result.contains("Ã—10^"))
   }
 
   @Test
@@ -330,3 +330,4 @@ class CalculatorEngineTest {
     assertEquals("0", engine.currentState().displayText)
   }
 }
+

@@ -1,4 +1,4 @@
-package com.forma.calculator.ui.theme
+﻿package com.my.calculator.ui.theme
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
@@ -129,3 +129,4 @@ fun FormaCalculatorTheme(
     )
   }
 }
+

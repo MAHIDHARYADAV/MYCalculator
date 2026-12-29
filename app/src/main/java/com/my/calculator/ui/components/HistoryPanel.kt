@@ -1,4 +1,4 @@
-package com.forma.calculator.ui.components
+﻿package com.my.calculator.ui.components
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
@@ -46,10 +46,10 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.forma.calculator.R
-import com.forma.calculator.calculator.HistoryEntry
-import com.forma.calculator.ui.theme.FormaTheme
-import com.forma.calculator.ui.theme.SpaceGroteskFontFamily
+import com.my.calculator.R
+import com.my.calculator.calculator.HistoryEntry
+import com.my.calculator.ui.theme.FormaTheme
+import com.my.calculator.ui.theme.SpaceGroteskFontFamily
 import java.text.DateFormat
 import java.util.Calendar
 import java.util.Date
@@ -374,3 +374,4 @@ private fun HistoryEmptyState(modifier: Modifier = Modifier) {
     }
   }
 }
+

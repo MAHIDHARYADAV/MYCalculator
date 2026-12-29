@@ -1,4 +1,4 @@
-package com.forma.calculator.ui.theme
+﻿package com.my.calculator.ui.theme
 
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Shapes
@@ -10,3 +10,4 @@ val FormaShapes = Shapes(
   large = RoundedCornerShape(22.dp),
   extraLarge = RoundedCornerShape(28.dp),
 )
+

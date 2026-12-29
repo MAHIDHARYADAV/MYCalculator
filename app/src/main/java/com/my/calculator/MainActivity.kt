@@ -1,4 +1,4 @@
-package com.forma.calculator
+﻿package com.my.calculator
 
 import android.graphics.Color
 import android.os.Bundle
@@ -10,10 +10,10 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.forma.calculator.data.CalculatorStorage
-import com.forma.calculator.ui.CalculatorScreen
-import com.forma.calculator.ui.CalculatorViewModel
-import com.forma.calculator.ui.theme.FormaCalculatorTheme
+import com.my.calculator.data.CalculatorStorage
+import com.my.calculator.ui.CalculatorScreen
+import com.my.calculator.ui.CalculatorViewModel
+import com.my.calculator.ui.theme.FormaCalculatorTheme
 
 class MainActivity : ComponentActivity() {
   override fun onCreate(savedInstanceState: Bundle?) {
@@ -52,3 +52,4 @@ class MainActivity : ComponentActivity() {
     }
   }
 }
+

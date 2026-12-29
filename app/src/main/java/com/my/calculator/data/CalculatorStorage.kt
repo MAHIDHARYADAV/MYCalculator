@@ -1,7 +1,7 @@
-package com.forma.calculator.data
+﻿package com.my.calculator.data
 
 import android.content.Context
-import com.forma.calculator.calculator.HistoryEntry
+import com.my.calculator.calculator.HistoryEntry
 import org.json.JSONArray
 import org.json.JSONObject
 
@@ -77,3 +77,4 @@ class CalculatorStorage(context: Context) {
     private const val FIELD_TIMESTAMP = "timestamp"
   }
 }
+

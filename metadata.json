@@ -1,6 +1,6 @@
 {
-  "name": "Forma Calculator",
-  "description": "A minimalist offline Android calculator with precision arithmetic, calculation history, and dark/light themes.",
+  "name": "Calculator",
+  "description": "MYCalculator v1.2.0 — an offline Android calculator with Standard and Scientific modes, five Light/Dark themes, memory keys, undo/redo, and searchable history.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

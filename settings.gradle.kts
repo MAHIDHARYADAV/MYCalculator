@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "Forma Calculator"
+rootProject.name = "MYCalculator"
 
 include(":app")

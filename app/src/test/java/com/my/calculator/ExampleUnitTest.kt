@@ -1,6 +1,6 @@
-﻿package com.my.calculator
+package com.my.calculator
 
-import org.junit.Assert.*
+import org.junit.Assert.assertEquals
 import org.junit.Test
 
 /**
@@ -14,4 +14,3 @@ class ExampleUnitTest {
     assertEquals(4, 2 + 2)
   }
 }
-

@@ -1,4 +1,4 @@
-﻿package com.my.calculator
+package com.my.calculator
 
 import android.graphics.Color
 import android.os.Bundle
@@ -10,29 +10,31 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.my.calculator.data.CalculatorStorage
+import com.my.calculator.data.SharedPreferencesCalculatorRepository
 import com.my.calculator.ui.CalculatorScreen
 import com.my.calculator.ui.CalculatorViewModel
-import com.my.calculator.ui.theme.FormaCalculatorTheme
+import com.my.calculator.ui.theme.MYCalculatorTheme
+import com.my.calculator.ui.theme.resolveIsDark
 
 class MainActivity : ComponentActivity() {
   override fun onCreate(savedInstanceState: Bundle?) {
     super.onCreate(savedInstanceState)
-    val storage = CalculatorStorage(applicationContext)
+    val repository = SharedPreferencesCalculatorRepository(applicationContext)
 
     enableEdgeToEdge(
-      statusBarStyle = SystemBarStyle.dark(Color.TRANSPARENT),
-      navigationBarStyle = SystemBarStyle.dark(Color.TRANSPARENT),
+      statusBarStyle = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT),
+      navigationBarStyle = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT),
     )
 
     setContent {
       val viewModel: CalculatorViewModel = viewModel(
-        factory = CalculatorViewModel.factory(storage),
+        factory = CalculatorViewModel.factory(repository),
       )
       val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+      val isDark = resolveIsDark(uiState.preferences.appearanceMode)
 
-      LaunchedEffect(uiState.isDarkTheme) {
-        val barStyle = if (uiState.isDarkTheme) {
+      LaunchedEffect(isDark) {
+        val barStyle = if (isDark) {
           SystemBarStyle.dark(Color.TRANSPARENT)
         } else {
           SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT)
@@ -43,7 +45,11 @@ class MainActivity : ComponentActivity() {
         )
       }
 
-      FormaCalculatorTheme(darkTheme = uiState.isDarkTheme) {
+      MYCalculatorTheme(
+        themeId = uiState.preferences.themeId,
+        appearanceMode = uiState.preferences.appearanceMode,
+        dynamicColor = uiState.preferences.dynamicColorEnabled,
+      ) {
         CalculatorScreen(
           uiState = uiState,
           viewModel = viewModel,
@@ -52,4 +58,3 @@ class MainActivity : ComponentActivity() {
     }
   }
 }
-
